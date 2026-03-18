@@ -1,0 +1,86 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #2563eb, #1e40af);
+  padding: 15px 40px;
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #facc15;
+}
+
+/* Landing Page */
+.landing-container {
+  text-align: center;
+  padding-top: 60px;
+}
+
+.landing-title {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 50px;
+}
+
+/* Card Layout */
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Cards */
+.card {
+  width: 260px;
+  padding: 30px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Icons */
+.icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* Card text */
+.card h2 {
+  margin: 10px 0;
+}
+
+.card p {
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}

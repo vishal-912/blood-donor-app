@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.landing-container {
+    min-height: 90vh;
+    background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+    text-align: center;
+    padding-top: 60px;
+}
+
+.landing-title {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 260px;
+    padding: 30px;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    margin: 10px 0;
+}
+
+.card p {
+    color: #555;
+}
+/* Blood Drop Background */
+.blood-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.blood-bg span {
+    position: absolute;
+    font-size: 40px;
+    animation: floatBlood 12s linear infinite;
+    opacity: 0.2;
+}
+
+/* Random positions */
+.blood-bg span:nth-child(1) {
+    left: 10%;
+    animation-duration: 10s;
+}
+
+.blood-bg span:nth-child(2) {
+    left: 25%;
+    animation-duration: 14s;
+}
+
+.blood-bg span:nth-child(3) {
+    left: 40%;
+    animation-duration: 12s;
+}
+
+.blood-bg span:nth-child(4) {
+    left: 55%;
+    animation-duration: 16s;
+}
+
+.blood-bg span:nth-child(5) {
+    left: 70%;
+    animation-duration: 11s;
+}
+
+.blood-bg span:nth-child(6) {
+    left: 85%;
+    animation-duration: 15s;
+}
+
+.blood-bg span:nth-child(7) {
+    left: 95%;
+    animation-duration: 13s;
+}
+
+@keyframes floatBlood {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(-10vh) rotate(360deg);
+    }
+}
