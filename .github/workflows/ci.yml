@@ -1,11 +1,10 @@
-name: Build project
-run: CI=false npm run build
+name: Build Project
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
+    branches: [main]
 
 jobs:
   build:
@@ -13,16 +12,13 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Setup Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 20
 
-      # ========================
-      # FRONTEND
-      # ========================
       - name: Install frontend dependencies
         working-directory: ./frontend
         run: npm install
@@ -33,9 +29,6 @@ jobs:
         env:
           CI: false
 
-      # ========================
-      # BACKEND
-      # ========================
       - name: Install backend dependencies
         working-directory: ./backend
         run: npm install
