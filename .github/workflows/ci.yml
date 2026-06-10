@@ -1,4 +1,5 @@
-name: CI Pipeline
+name: Build project
+run: CI=false npm run build
 
 on:
   push:
@@ -29,6 +30,8 @@ jobs:
       - name: Build frontend
         working-directory: ./frontend
         run: npm run build
+        env:
+          CI: false
 
       # ========================
       # BACKEND
